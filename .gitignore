@@ -12,3 +12,4 @@ wheels/
 # Other Files
 fastapi-src/
 chunks.jsonl
+index.npz
