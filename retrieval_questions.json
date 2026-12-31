@@ -1,0 +1,79 @@
+[
+  {
+    "question": "how do I let a website on another domain call my API",
+    "relevant": ["tutorial/cors.md"]
+  },
+  {
+    "question": "how do I return a 404 when an item doesn't exist",
+    "relevant": ["tutorial/handling-errors.md"]
+  },
+  {
+    "question": "how can I run code before every request",
+    "relevant": ["tutorial/middleware.md"]
+  },
+  { "question": "HTTPException", "relevant": ["tutorial/handling-errors.md"] },
+  {
+    "question": "how do I read a value from the URL path, like the 5 in /items/5",
+    "relevant": ["tutorial/path-params.md"]
+  },
+  {
+    "question": "how do I make a query parameter optional",
+    "relevant": ["tutorial/query-params.md"]
+  },
+  {
+    "question": "how do I accept JSON data in a POST request",
+    "relevant": ["tutorial/body.md"]
+  },
+  {
+    "question": "how do I let users upload a file",
+    "relevant": ["tutorial/request-files.md"]
+  },
+  {
+    "question": "how do I read a cookie sent by the browser",
+    "relevant": ["tutorial/cookie-params.md"]
+  },
+  {
+    "question": "send an email after returning the response so the user doesn't wait",
+    "relevant": ["tutorial/background-tasks.md"]
+  },
+  {
+    "question": "open a database session for a request and close it afterwards",
+    "relevant": [
+      "tutorial/dependencies/dependencies-with-yield.md",
+      "tutorial/sql-databases.md"
+    ]
+  },
+  {
+    "question": "log users in with a username and password",
+    "relevant": ["tutorial/security/simple-oauth2.md"]
+  },
+  {
+    "question": "split my app into several files",
+    "relevant": ["tutorial/bigger-applications.md"]
+  },
+  {
+    "question": "how do I write tests for my API",
+    "relevant": ["tutorial/testing.md"]
+  },
+  {
+    "question": "serve images and CSS files",
+    "relevant": ["tutorial/static-files.md"]
+  },
+  {
+    "question": "should I use async def or normal def",
+    "relevant": ["async.md"]
+  },
+  {
+    "question": "return 201 Created instead of 200",
+    "relevant": ["tutorial/response-status-code.md"]
+  },
+  {
+    "question": "stop the password from showing up in the response",
+    "relevant": ["tutorial/response-model.md", "tutorial/extra-models.md"]
+  },
+  { "question": "allow_origins", "relevant": ["tutorial/cors.md"] },
+  {
+    "question": "read the User-Agent header",
+    "relevant": ["tutorial/header-params.md"]
+  }
+]
