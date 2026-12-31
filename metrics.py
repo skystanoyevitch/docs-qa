@@ -4,20 +4,9 @@ def first_relevant_rank(sources, relevant):
             return index
     return None
 
-
 def recall_at_k(ranks, k):
     count = sum(1 for rank in ranks if rank is not None and rank <= k)
     return count  / len(ranks)
-
-# def mrr(ranks):
-#     for rank in ranks:
-#         if rank is not None and rank > 0:
-#             found = rank / 1
-#             return found
-#         if rank is None:
-#             misses = 0
-#             return misses
-#         return rank / len(ranks)
 
 def mrr(ranks):
     average_mrr =  sum((1 / rank if rank is not None and rank  > 0 else 0) for rank in ranks )
